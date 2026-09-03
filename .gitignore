@@ -1,0 +1,7 @@
+.env
+.context.json
+__pycache__/
+*.pyc
+seed.db
+server.log 
+real_estate.db
